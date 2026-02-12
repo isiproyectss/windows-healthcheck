@@ -1,0 +1,7 @@
+# Ignorar carpetas de reportes y logs generados
+logs/
+reports/
+
+# Ignorar archivos temporales de PowerShell
+*.ps1.xml
+*.ps1~ 
